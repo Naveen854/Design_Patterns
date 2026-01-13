@@ -5,6 +5,10 @@ public class LoggerFactory {
         switch(logLevel){
             case DEBUG:
                 return new DebugLogger();
+            case ERROR:
+                return new ErrorLogger();
+            case INFO:
+                return new InfoLogger();
             default:
                 return null;
         }
