@@ -1,1 +1,4 @@
+.pixi/*
+!.pixi/config.toml
 node_modules
+pixi.*
